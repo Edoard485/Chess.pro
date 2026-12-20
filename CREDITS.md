@@ -6,3 +6,5 @@
 - **Pièces « Chessnut »** — Alexis Luengas, Apache 2.0.
 - Interface, sons de synthèse (Web Audio), logo « Tempo », exercices (générés puis vérifiés avec Stockfish) : créés pour ce projet.
 - Le classement contient des joueurs **fictifs** générés localement ; aucune donnée n'est envoyée à un serveur.
+
+- **PeerJS** (MIT) — connexion pair à pair WebRTC pour le jeu en ligne.
